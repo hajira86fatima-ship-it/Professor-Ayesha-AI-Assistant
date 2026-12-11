@@ -1,0 +1,722 @@
+[
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 1,
+    "text": "Chapter 1\nIntroduction\nSteven M. LaValle\nUniversity of Oulu\nCopyright Steven M. LaValle 2020\nAvailable for downloading at http://lavalle.pl/vr/"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 2,
+    "text": "Chapter 1\nIntroduction\n1.1 What Is Virtual Reality?\nVirtual reality (VR) technology is evolving rapidly, making it undesirable to deﬁne\nVR in terms of speciﬁc devices that may fall out of favor in a year or two. In\nthis book, we are concerned with fundamental principles that are less sensitive to\nparticular technologies and therefore survive the test of time. Our ﬁrst challenge\nis to consider what VR actually means, in a way that captures the most crucial\naspects in spite of rapidly changing technology. The concept must also be general\nenough to encompass what VR is considered today and what we envision for its\nfuture.\nWe start with two thought-provoking examples: 1) A human having an ex-\nperience of ﬂying over virtual San Francisco by ﬂapping his own wings (Figure\n1.1); 2) a gerbil running on a freely rotating ball while exploring a virtual maze\nthat appears on a projection screen around the mouse (Figure 1.2). We want our\ndeﬁnition of VR to be broad enough to include these examples a"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 2,
+    "text": "g on a freely rotating ball while exploring a virtual maze\nthat appears on a projection screen around the mouse (Figure 1.2). We want our\ndeﬁnition of VR to be broad enough to include these examples and many more,\nwhich are coming in Section 1.2. This motivates the following.\nDeﬁnition of VR: Inducing targeted behavior in an organism by using artiﬁcial\nsensory stimulation, while the organism has little or no awareness of the interfer-\nence.\nFour key components appear in the deﬁnition:\n1. Targeted behavior: The organism is having an “experience” that was de-\nsigned by the creator. Examples include ﬂying, walking, exploring, watching\na movie, and socializing with other organisms.\n2. Organism: This could be you, someone else, or even another life form such\nas a fruit ﬂy, cockroach, ﬁsh, rodent, or monkey (scientists have used VR\ntechnology on all of these!).\n1\n2 S. M. LaValle: Virtual Reality\nFigure 1.1: In the Birdly experience from the Zurich University of the Arts, the\nuser, wearing a "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 2,
+    "text": "t, or monkey (scientists have used VR\ntechnology on all of these!).\n1\n2 S. M. LaValle: Virtual Reality\nFigure 1.1: In the Birdly experience from the Zurich University of the Arts, the\nuser, wearing a VR headset, ﬂaps his wings while ﬂying over virtual San Francisco.\nA motion platform and fan provide additional sensory stimulation. The ﬁgure on\nthe right shows the stimulus presented to each eye.\n(a) (b)\nFigure 1.2: (a) An experimental setup used by neurobiologists at LMU Munich\nto present visual stimuli to a gerbil while it runs on a spherical ball that acts as\na treadmill (Figure from [24]). (b) A picture of a similar experiment, performed\nat Princeton University."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 3,
+    "text": "1.1. WHAT IS VIRTUAL REALITY? 3\n3. Artiﬁcial sensory stimulation: Through the power of engineering, one or\nmore senses of the organism become co-opted, at least partly, and their\nordinary inputs are replaced or enhanced by artiﬁcial stimulation.\n4. Awareness: While having the experience, the organism seems unaware of the\ninterference, thereby being “fooled” into feeling present in a virtual world.\nThis unawareness leads to a sense of presence in an altered or alternative\nworld. It is accepted as being natural.\nYou have probably seen optical illusions before. A VR system causes a perceptual\nillusion to be maintained for the organism. For this reason, human physiology\nand perception represent a large part of this book.\nTesting the boundaries The examples shown in Figures 1.1 and 1.2 clearly\nﬁt the deﬁnition. Anyone donning a modern VR headset1 and enjoying a session\nshould also be included. How far does our VR deﬁnition allow one to stray from the\nmost common examples? Perhaps listening "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 3,
+    "text": "ﬁt the deﬁnition. Anyone donning a modern VR headset1 and enjoying a session\nshould also be included. How far does our VR deﬁnition allow one to stray from the\nmost common examples? Perhaps listening to music through headphones should\nbe included. What about watching a movie at a theater? Clearly, technology has\nbeen used in the form of movie projectors and audio systems to provide artiﬁcial\nsensory stimulation. Continuing further, what about a portrait or painting on\nthe wall? The technology in this case involves paints and a canvass. Finally, we\nmight even want reading a novel to be considered as VR. The technologies are\nwriting and printing. The stimulation is visual, but does not seem as direct as a\nmovie screen and audio system. In this book, we not worry too much about the\nprecise boundary of our VR deﬁnition. Good arguments could be made either\nway about some of these borderline cases, but it is more impotant to understand\nthe key ideas for the core of VR. The boundary cases als"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 3,
+    "text": "undary of our VR deﬁnition. Good arguments could be made either\nway about some of these borderline cases, but it is more impotant to understand\nthe key ideas for the core of VR. The boundary cases also serve as a good point\nof reference for historical perspective, which is presented in Section 1.3.\nWho is the fool? Returning to the VR deﬁnition above, the idea of “fooling”\nan organism might seem ﬂuﬀy or meaningless; however, this can be made sur-\nprisingly concrete using research from neurobiology. When an animal explores its\nenvironment, neural structures composed of place cells are formed that encode\nspatial information about its surroundings [15, 16]; see Figure 1.3(a). Each place\ncell is activated precisely when the organism returns to a particular location that\nis covered by it. Although less understood, grid cells even encode locations in a\nmanner similar to Cartesian coordinates [14] (Figure 1.3(b)). It has been shown\nthat these neural structures may form in an organism, even wh"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 3,
+    "text": "ugh less understood, grid cells even encode locations in a\nmanner similar to Cartesian coordinates [14] (Figure 1.3(b)). It has been shown\nthat these neural structures may form in an organism, even when having a VR\nexperience [1, 4, 9]. In other words, our brains may form place cells for places\nthat are not real! This is a clear indication that VR is fooling our brains, at least\npartially. At this point, you may wonder whether reading a novel that meticu-\nlously describes an environment that does not exist will cause place cells to be\ngenerated.\n1This is also referred to as a head mounted display or HMD.\n4 S. M. LaValle: Virtual Reality\nFigure 1.3: (a) We animals assign neurons as place cells, which ﬁre when we return\nto speciﬁc locations. This ﬁgure depicts the spatial ﬁring patterns of eight place\ncells in a rat brain as it runs back and forth along a winding track (ﬁgure by\nStuart Layton). (b) We even have grid cells, which ﬁre in uniformly, spatially\ndistributed patterns, apparentl"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 3,
+    "text": "ight place\ncells in a rat brain as it runs back and forth along a winding track (ﬁgure by\nStuart Layton). (b) We even have grid cells, which ﬁre in uniformly, spatially\ndistributed patterns, apparently encoding location coordinates (ﬁgure by Torkel\nHafting).\nFigure 1.4: A VR thought experiment: The brain in a vat, by Gilbert Harman in\n1973. (Figure by Alexander Wivel.)"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": "1.1. WHAT IS VIRTUAL REALITY? 5\nWe also cannot help wondering whether we are always being fooled, and some\ngreater reality has yet to reveal itself to us. This problem has intrigued the\ngreatest philosophers over many centuries. One of the oldest instances is the\nAllegory of the Cave, presented by Plato in Republic. In this, Socrates describes\nthe perspective of people who have spent their whole lives chained to a cave wall.\nThey face a blank wall and only see shadows projected onto the walls as people\npass by. He explains that the philosopher is like one of the cave people being\nﬁnally freed from the cave to see the true nature of reality, rather than being\nonly observed through projections. This idea has been repeated and popularized\nthroughout history, and also connects deeply with spirituality and religion. In\n1641, Ren´e Descartes hypothesized the idea of an evil demon who has directed\nhis entire eﬀort at deceiving humans with the illusion of the external physical\nworld. In 1973, "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": "ituality and religion. In\n1641, Ren´e Descartes hypothesized the idea of an evil demon who has directed\nhis entire eﬀort at deceiving humans with the illusion of the external physical\nworld. In 1973, Gilbert Hartman introduced the idea of a brain in a vat (Figure\n1.4), which is a thought experiment that suggests how such an evil demon might\noperate. This is the basis of the 1999 movie The Matrix. In that story, machines\nhave fooled the entire human race by connecting to their brains to a convincing\nsimulated world, while harvesting their real bodies. The lead character Neo must\ndecide whether to face the new reality or take a memory-erasing pill that will\nallow him to comfortably live in the simulation without awareness of the ruse.\nTerminology regarding various “realities” The term virtual reality dates\nback to German philosopher Immanuel Kant [25], although its use did not in-\nvolve technology. Kant introduced the term to refer to the “reality” that exists in\nsomeone’s mind, as diﬀer"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": "l reality dates\nback to German philosopher Immanuel Kant [25], although its use did not in-\nvolve technology. Kant introduced the term to refer to the “reality” that exists in\nsomeone’s mind, as diﬀerentiated from the external physical world, which is also\na reality. The modern use the VR term was popularized by Jaron Lanier in the\n1980s. Unfortunately, name virtual reality itself seems to be self contradictory,\nwhich is a philosophical problem rectiﬁed in [3] by proposing the alternative term\nvirtuality. While acknowledging this issue, we will nevertheless continue onward\nwith term virtual reality. The following distinction, however, will become impor-\ntant: The real world refers to the physical world that contains the user at the time\nof the experience, and the virtual world refers to the perceived world as part of\nthe targeted VR experience.\nAlthough the term VR is already quite encompassing, several competing terms\nrelated to VR are in common use at present. The term virtual enviro"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": "e perceived world as part of\nthe targeted VR experience.\nAlthough the term VR is already quite encompassing, several competing terms\nrelated to VR are in common use at present. The term virtual environments pre-\ndates widespread usage of VR and is preferred by most university researchers [8].\nIt is typically considered to be synonymous with VR; however, we emphasize in\nthis book that the perceived environment could be a photographically captured\n“real” world just as well as a completely synthetic world. Thus, the perceived envi-\nronment presented in VR need not seem “virtual”. Augmented reality (AR) refers\nto systems in which most of the visual stimuli are propagated directly through\nglass or cameras to the eyes, and some additional structures, such as text and\ngraphics, appear to be superimposed onto the user’s world. The term mixed real-\nity (MR) is sometimes used to refer to an entire spectrum that encompasses VR,\n6 S. M. LaValle: Virtual Reality\nFigure 1.5: When considering a VR sy"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": "imposed onto the user’s world. The term mixed real-\nity (MR) is sometimes used to refer to an entire spectrum that encompasses VR,\n6 S. M. LaValle: Virtual Reality\nFigure 1.5: When considering a VR system, it is tempting to focus only on the\ntraditional engineering parts: Hardware and software. However, it is equally im-\nportant, if not more important, to understand and exploit the characteristics of\nhuman physiology and perception. Because we did not design ourselves, these\nﬁelds can be considered as reverse engineering. All of these parts tightly ﬁt to-\ngether to form perception engineering.\nAR, and ordinary reality [13]. People have realized that these decades-old terms\nand distinctions have eroded away in recent years, especially as unifying tech-\nnologies have rapidly advanced. Therefore, attempts have been recently made to\nhastily unify them back together again under the headings XR, X Reality, VR/AR,\nAR/VR, VR/AR/MR and so on.\nThe related notion of Telepresence refers to systems"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": "ore, attempts have been recently made to\nhastily unify them back together again under the headings XR, X Reality, VR/AR,\nAR/VR, VR/AR/MR and so on.\nThe related notion of Telepresence refers to systems that enable users to feel\nlike they are somewhere else in the real world; if they are able to control anything,\nsuch as a ﬂying drone, then teleoperation is an appropriate term. For our purposes,\nvirtual environments, AR, mixed reality, telepresence, and teleoperation will all\nbe considered as perfect examples of VR.\nThe most important idea of VR is that the user’s perception of reality has\nbeen altered through engineering, rather than whether the environment they be-\nlieve they are in seems more “real” or “virtual”. A perceptual illusion has been\nengineered. Thus, another reasonable term for this area, especially if considered\nas an academic discipline, could be perception engineering, engineering methods\nare being used to design, develop, and deliver perceptual illusions to the user. Fi"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 4,
+    "text": " this area, especially if considered\nas an academic discipline, could be perception engineering, engineering methods\nare being used to design, develop, and deliver perceptual illusions to the user. Fig-\nure 1.5 illustrates the ingredients of perception engineering, which also motivates\nthe topics of book, which are a mixture of engineering and human psysiology and\nperception."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": "1.1. WHAT IS VIRTUAL REALITY? 7\nInteractivity Most VR experiences involve another crucial component: inter-\naction. Does the sensory stimulation depend on actions taken by the organism?\nIf the answer is “no”, then the VR system is called open-loop; otherwise, it is\nclosed-loop. In the case of closed-loop VR, the organism has partial control over\nthe sensory stimulation, which could vary as a result of body motions, including\neyes, head, hands, or legs. Other possibilities include voice commands, heart rate,\nbody temperature, and skin conductance (are you sweating?).\nFirst- vs. Third-person Some readers of this book might want to develop\nVR systems or experiences. In this case, pay close attention to this next point!\nWhen a scientist designs an experiment for an organism, as shown in Figure 1.2,\nthen the separation is clear: The laboratory subject (organism) has a ﬁrst-person\nexperience, while the scientist is a third-person observer. The scientist carefully\ndesigns the VR system as par"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": " 1.2,\nthen the separation is clear: The laboratory subject (organism) has a ﬁrst-person\nexperience, while the scientist is a third-person observer. The scientist carefully\ndesigns the VR system as part of an experiment that will help to resolve a scientiﬁc\nhypothesis. For example, how does turning oﬀ a few neurons in a rat’s brain aﬀect\nits navigation ability? On the other hand, when engineers or developers construct\na VR system or experience, they are usually targeting themselves and people\nlike them. They feel perfectly comfortable moving back and forth between being\nthe “scientist” and the “lab subject” while evaluating and reﬁning their work.\nAs you will learn throughout this book, this is a bad idea! The creators of the\nexperience are heavily biased by their desire for it to succeed without having to\nredo their work. They also know what the experience is supposed to mean or\naccomplish, which provides a strong bias in comparison to a fresh subject. To\ncomplicate matters further, th"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": "ithout having to\nredo their work. They also know what the experience is supposed to mean or\naccomplish, which provides a strong bias in comparison to a fresh subject. To\ncomplicate matters further, the creator’s body will physically and mentally adapt\nto whatever ﬂaws are present so that they may soon become invisible. You have\nprobably seen these kinds of things before. For example, it is hard to predict\nhow others will react to your own writing. Also, it is usually harder to proofread\nyour own writing in comparison to that of others. In the case of VR, these eﬀects\nare much stronger and yet elusive to the point that you must force yourself to\npay attention to them. Take great care when hijacking the senses that you have\ntrusted all of your life. This will most likely be uncharted territory for you.\nMore real than reality? How “real” should the VR experience be? It is\ntempting to try to make it match our physical world as closely as possible. This is\nreferred to in Section 10.1 as the"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": "ry for you.\nMore real than reality? How “real” should the VR experience be? It is\ntempting to try to make it match our physical world as closely as possible. This is\nreferred to in Section 10.1 as the universal simulation principle: Any interaction\nmechanism in the real world can be simulated in VR. Our brains are most familiar\nwith these settings, thereby making it seem most appropriate. This philosophy has\ndominated the video game industry at times, for example, in the development of\nhighly realistic ﬁrst-person shooter (FPS) games that are beautifully rendered on\nincreasingly advanced graphics cards. In spite of this, understand that extremely\nsimple, cartoon-like environments can also be eﬀective and even preferable. Ex-\namples appear throughout history, as discussed in Section 1.3.\nIf you are a creator of VR experiences, think carefully about the task, goals,\n8 S. M. LaValle: Virtual Reality\nor desired eﬀect you want to have on the user. You have the opportunity to\nmake the experi"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": " you are a creator of VR experiences, think carefully about the task, goals,\n8 S. M. LaValle: Virtual Reality\nor desired eﬀect you want to have on the user. You have the opportunity to\nmake the experience better than reality. What will they be doing? Taking a math\ncourse? Experiencing a live theatrical performance? Writing software? Designing\na house? Maintaining a long-distance relationship? Playing a game? Having a\nmeditation and relaxation session? Traveling to another place on Earth, or in\nthe universe? For each of these, think about how the realism requirements might\nvary. For example, consider writing software in VR. We currently write software\nby typing into windows that appear on a large screen. Note that even though this\nis a familiar experience for many people, it was not even possible in the physical\nworld of the 1950s. In VR, we could simulate the modern software development\nenvironment by convincing the programmer that she is sitting in front of a screen;\nhowever, this mis"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": "ssible in the physical\nworld of the 1950s. In VR, we could simulate the modern software development\nenvironment by convincing the programmer that she is sitting in front of a screen;\nhowever, this misses the point that we can create almost anything in VR. Perhaps\na completely new interface will emerge that does not appear to be a screen sitting\non a desk in an oﬃce. For example, the windows could be ﬂoating above a\nsecluded beach or forest. Furthermore, imagine how a debugger could show the\nprogram execution trace. In all of these examples, it will important to determine\nthe perception-based criteria that need to be satisﬁed for the perceptual illusions\nto be convincingly and comfortably maintained for the particular VR experience\nof interest.\nSynthetic vs. captured Two extremes exist when constructing a virtual world\nas part of a VR experience. At one end, we may program a synthetic world, which\nis completely invented from geometric primitives and simulated physics. This\nis common in "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": " constructing a virtual world\nas part of a VR experience. At one end, we may program a synthetic world, which\nis completely invented from geometric primitives and simulated physics. This\nis common in video games and such virtual environments were assumed to be\nthe main way to experience VR in earlier decades. At the other end, the world\nmay be captured using modern imaging techniques. For viewing on a screen, the\nvideo camera has served this purpose for over a century. Capturing panoramic\nimages and videos and then seeing them from any viewpoint in a VR system is\na natural extension. In many settings, however, too much information is lost\nwhen projecting the real world onto the camera sensor. What happens when\nthe user changes her head position and viewpoint? More information should be\ncaptured in this case. Using depth sensors and SLAM (Simultaneous Localization\nAnd Mapping) techniques, a 3D representation of the surrounding world can be\ncaptured and maintained over time as it changes"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": "tured in this case. Using depth sensors and SLAM (Simultaneous Localization\nAnd Mapping) techniques, a 3D representation of the surrounding world can be\ncaptured and maintained over time as it changes. It is extremely diﬃcult, however,\nto construct an accurate and reliable representation, unless the environment is\nexplicitly engineered for such capture (for example, a motion capture studio).\nAs humans interact, it becomes important to track their motions, which is an\nimportant form of capture. What are their facial expressions while wearing a VR\nheadset? Do we need to know their hand gestures? What can we infer about\ntheir emotional state? Are their eyes focused on me? Synthetic representations of\nourselves called avatars enable us to interact and provide a level of anonymity, if\ndesired in some contexts. The attentiveness or emotional state can be generated\nsynthetically. We can also enhance our avatars by tracking the motions and other"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 5,
+    "text": "n some contexts. The attentiveness or emotional state can be generated\nsynthetically. We can also enhance our avatars by tracking the motions and other"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "1.2. MODERN VR EXPERIENCES 9\nattributes of our actual bodies. A well-known problem is the uncanny valley, in\nwhich a high degree of realism has been achieved in an avatar, but its appearance\nmakes people feel uneasy. It seems almost right, but the small diﬀerences are\ndisturbing. There is currently no easy way to make ourselves appear to others in\na VR experience exactly as we do in the real world, and in most cases, we might\nnot want to.\nHealth and safety Although the degree of required realism may vary based on\nthe tasks, one requirement remains invariant: The health and safety of the users.\nUnlike simpler media such as radio or television, VR has the power to overwhelm\nthe senses and the brain, leading to fatigue or sickness. This phenomenon has\nbeen studied under the heading of simulator sickness for decades; in this book\nwe will refer to adverse symptoms from VR usage as VR sickness. Sometimes\nthe discomfort is due to problems in the VR hardware and low-level software;\nhowever, in"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "or sickness for decades; in this book\nwe will refer to adverse symptoms from VR usage as VR sickness. Sometimes\nthe discomfort is due to problems in the VR hardware and low-level software;\nhowever, in many cases, it is caused by a careless developer who misunderstands\nor disregards the side eﬀects of the experience on the user. This is one reason\nwhy human physiology and perceptual psychology are large components of this\nbook. To engineer comfortable VR experiences, one must understand how these\nfactor in. In many cases, fatigue arises because the brain appears to work harder\nto integrate the unusual stimuli being presented to the senses. In some cases,\ninconsistencies with prior expectations, and outputs from other senses, even lead\nto dizziness and nausea.\nAnother factor that leads to fatigue is an interface that requires large amounts\nof muscular eﬀort. For example, it might be tempting move objects around in\na sandbox game by moving your arms around in space. This quickly leads to\n"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "tigue is an interface that requires large amounts\nof muscular eﬀort. For example, it might be tempting move objects around in\na sandbox game by moving your arms around in space. This quickly leads to\nfatigue and an avoidable phenomenon called gorilla arms, in which people feel\nthat the weight of their extended arms is unbearable. For example, by following\nthe principle of the computer mouse, it may be possible to execute large, eﬀective\nmotions in the virtual world by small, comfortable motions of a controller. Over\nlong periods of time, the brain will associate the motions well enough for it to\nseem realistic while also greatly reducing fatigue. This will be revisited in Section\n??.\n1.2 Modern VR Experiences\nThe current generation of VR systems was brought about by advances in display,\nsensing, and computing technology from the smartphone industry. From Palmer\nLuckey’s 2012 Oculus Rift design to building a viewing case for smart phones\n[10, 17, 20], the world has quickly changed as VR"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "nsing, and computing technology from the smartphone industry. From Palmer\nLuckey’s 2012 Oculus Rift design to building a viewing case for smart phones\n[10, 17, 20], the world has quickly changed as VR headsets are mass produced and\nplaced onto the heads of millions of people. This trend is similar in many ways to\nthe home computer and web browser revolutions; as a wider variety of people have\naccess to the technology, the set of things they do with it substantially broadens.\n10 S. M. LaValle: Virtual Reality\nThis section provides a quick overview of what people are doing with VR\nsystems, and provides a starting point for searching for similar experiences on the\nInternet. Here, we can only describe the experiences in words and pictures, which\nis a long way from the appreciation gained by experiencing them yourself. This\nprinted medium (a book) is woefully inadequate for fully conveying the medium\nof VR. Perhaps this is how it was in the 1890s to explain in a newspaper what a\nmovie theat"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "periencing them yourself. This\nprinted medium (a book) is woefully inadequate for fully conveying the medium\nof VR. Perhaps this is how it was in the 1890s to explain in a newspaper what a\nmovie theater was like! If possible, it is strongly recommended that you try many\nVR experiences yourself to form ﬁrst-hand opinions and spark your imagination\nto do something better.\nVideo games People have dreamed of entering their video game worlds for\ndecades. By 1982, this concept was already popularized by the Disney movie Tron.\nFigure 1.6 shows several video game experiences in VR. Most gamers currently\nwant to explore large, realistic worlds through an avatar. Figure 1.6(a) shows\nValve’s Portal 2 for the HTC Vive headset. Figure 1.6(b) shows an omnidirectional\ntreadmill peripheral that gives users the sense of walking while they slide their feet\nin a dish on the ﬂoor. These two examples give the user a ﬁrst-person perspective\nof their character. By contrast, Figure 1.6(c) shows Lucky’s Tale, "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "s the sense of walking while they slide their feet\nin a dish on the ﬂoor. These two examples give the user a ﬁrst-person perspective\nof their character. By contrast, Figure 1.6(c) shows Lucky’s Tale, which instead\nyields a comfortable third-person perspective as the user seems to ﬂoat above the\ncharacter that she controls. Figure 1.6(d) shows a game that contrasts all the\nothers in that it was designed to speciﬁcally exploit the power of VR.\nImmersive cinema Hollywood movies continue to oﬀer increasing degrees of\nrealism. Why not make the viewers feel like they are part of the scene? Figure\n1.7 shows an immersive short story. Movie directors are entering a fascinating\nnew era of ﬁlm. The tricks of the trade that were learned across the 20th century\nneed to be reinvestigated because they are based on the assumption that the\ncinematographer controls the camera viewpoint. In VR, viewers can look in any\ndirection, and perhaps even walk through the scene. What should they be allowed\nto do? "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "e based on the assumption that the\ncinematographer controls the camera viewpoint. In VR, viewers can look in any\ndirection, and perhaps even walk through the scene. What should they be allowed\nto do? How do you make sure they do not miss part of the story? Should the\nstory be linear, or should it adapt to the viewer’s actions? Should the viewer be\na ﬁrst-person character in the ﬁlm, or a third-person observer who in invisible to\nthe other characters? How can a group of friends experience a VR ﬁlm together?\nWhen are animations more appropriate versus the capture of real scenes?\nIt will take many years to resolve these questions and countless more that\nwill arise. In the meantime, VR can also be used as a kind of “wrapper” around\nexisting movies. Figure 1.8 shows the VR Cinema application, which allows the\nuser to choose any seat in a virtual movie theater. Whatever standard movies\nor videos that are on the user’s hard drive can be streamed to the screen in\nthe theater. These could be 2D"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 6,
+    "text": "hich allows the\nuser to choose any seat in a virtual movie theater. Whatever standard movies\nor videos that are on the user’s hard drive can be streamed to the screen in\nthe theater. These could be 2D or 3D movies. A projector in the back emits\nﬂickering lights and the audio is adjusted to mimic the acoustics of a real theater.\nThis provides an immediate way to leverage all content that was developed for\nviewing on a screen, and bring it into VR. Many simple extensions can be made"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 7,
+    "text": "1.2. MODERN VR EXPERIENCES 11\n(a) (b)\n(c) (d)\nFigure 1.6: (a) Valve’s Portal 2 demo, which shipped with The Lab for the HTC\nVive headset, is a puzzle-solving experience in a virtual world. (b) The Virtuix\nOmni treadmill for walking through ﬁrst-person shooter games. (c) Lucky’s Tale\nfor the Oculus Rift maintains a third-person perspective as the player ﬂoats above\nhis character. (d) In the Dumpy game from DePaul University, the player appears\nto have a large elephant trunk. The purpose of the game is to enjoy this unusual\nembodiment by knocking things down with a swinging trunk.\nwithout modifying the ﬁlms. For example, in a movie about zombies, a few\nvirtual zombies could enter the theater and start to chase you. In a movie about\ntornadoes, perhaps the theater rips apart. You can also have a social experience.\nImagine having “movie night” with your friends from around the world, while\nyou sit together in the virtual movie theater. You can even have the thrill of\nmisbehaving in the thea"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 7,
+    "text": " a social experience.\nImagine having “movie night” with your friends from around the world, while\nyou sit together in the virtual movie theater. You can even have the thrill of\nmisbehaving in the theater without getting thrown out.\nTelepresence The ﬁrst step toward feeling like we are somewhere else is cap-\nturing a panoramic view of the remote environment (Figure 1.9). Google’s Street\nView and Earth apps already rely on the captured panoramic images from millions\nof locations around the world. Simple VR apps that query the Street View server\ndirectly enable to user to feel like he is standing in each of these locations, while\neasily being able to transition between nearby locations (Figure 1.10). Panoramic\nvideo capture is even more compelling. Figure 1.11 shows a frame from an immer-\nsive rock concert experience. Even better is to provide live panoramic video in-\nterfaces, through which people can attend sporting events and concerts. Through\n12 S. M. LaValle: Virtual Reality\nFigure 1"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 7,
+    "text": "e rock concert experience. Even better is to provide live panoramic video in-\nterfaces, through which people can attend sporting events and concerts. Through\n12 S. M. LaValle: Virtual Reality\nFigure 1.7: In 2015, Oculus Story Studio produced Emmy-winning Henry, an\nimmersive short story about an unloved hedgehog who hopes to make a new\nfriend, the viewer."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 8,
+    "text": "1.2. MODERN VR EXPERIENCES 13\nFigure 1.8: VR Cinema, developed in 2013 by Joo-Hyung Ahn for the Oculus\nRift. Viewers could choose their seats in the theater and watch any movie they\nlike.\n(a) (b)\nFigure 1.9: An important component for achieving telepresence is to capture a\npanoramic view: (a) A car with cameras and depth sensors on top, used by Google\nto make Street View. (b) The Insta360 Pro captures and streams omnidirectional\nvideos.\n14 S. M. LaValle: Virtual Reality\n(a) (b)\nFigure 1.10: A simple VR experience that presents Google Street View images\nthrough a VR headset: (a) A familiar scene in Paris. (b) Left and right eye views\nare created inside the headset, while also taking into account the user’s looking\ndirection.\nFigure 1.11: Jaunt captured a panoramic video of Paul McCartney performing\nLive and Let Die, which provides a VR experience where users felt like they were\non stage with the rock star."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 8,
+    "text": "rforming\nLive and Let Die, which provides a VR experience where users felt like they were\non stage with the rock star."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 9,
+    "text": "1.2. MODERN VR EXPERIENCES 15\n(a) (b)\nFigure 1.12: Examples of robotic avatars: (a) The DORA robot from the Univer-\nsity of Pennsylvania mimics the users head motions, allowing him to look around\nin a remote world while maintaining a stereo view (panoramas are monoscopic).\n(b) The Plexidrone, a ﬂying robot that is designed for streaming panoramic video.\na live interface, interaction is possible. People can take video conferencing to the\nnext level by feeling present at the remote location. By connecting panoramic\ncameras to robots, the user is even allowed to move around in the remote en-\nvironment (Figure 1.12). Current VR technology allows us to virtually visit far\naway places and interact in most of the ways that were previously possible only\nwhile physically present. This leads to improved opportunities for telecommuting\nto work. This could ultimately help reverse the urbanization trend sparked by\nthe 19th-century industrial revolution, leading to deurbanization as we distribute\nmo"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 9,
+    "text": "oved opportunities for telecommuting\nto work. This could ultimately help reverse the urbanization trend sparked by\nthe 19th-century industrial revolution, leading to deurbanization as we distribute\nmore uniformly around the Earth.\nVirtual societies Whereas telepresence makes us feel like we are in another\npart of the physical world, VR also allows us to form entire societies that remind\nus of the physical world, but are synthetic worlds that contain avatars connected\nto real people. Figure 1.13 shows a Second Life scene in which people interact\nin a fantasy world through avatars; such experiences were originally designed to\nview on a screen but can now be experienced through VR. Groups of people could\nspend time together in these spaces for a variety of reasons, including common\nspecial interests, educational goals, or simply an escape from ordinary life.\nEmpathy The ﬁrst-person perspective provided by VR is a powerful tool for\ncausing people to feel empathy for someone else’s situatio"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 9,
+    "text": "terests, educational goals, or simply an escape from ordinary life.\nEmpathy The ﬁrst-person perspective provided by VR is a powerful tool for\ncausing people to feel empathy for someone else’s situation. The world continues\nto struggle with acceptance and equality for others of diﬀerent race, religion,\nage, gender, sexuality, social status, and education, while the greatest barrier to\nprogress is that most people cannot fathom what it is like to have a diﬀerent\nidentity. Figure 1.14 shows a VR project sponsored by the United Nations to\n16 S. M. LaValle: Virtual Reality\nFigure 1.13: Virtual societies develop through interacting avatars that meet in\nvirtual worlds that are maintained on a common server. A snapshot from Second\nLife is shown here.\nFigure 1.14: In Clouds Over Sidra, 2015, ﬁlm producer Chris Milk oﬀered a ﬁrst-\nperson perspective on the suﬀering of Syrian refugees (ﬁgure by Within, Clouds\nOver Sidra)."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 9,
+    "text": "oducer Chris Milk oﬀered a ﬁrst-\nperson perspective on the suﬀering of Syrian refugees (ﬁgure by Within, Clouds\nOver Sidra)."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 10,
+    "text": "1.2. MODERN VR EXPERIENCES 17\nFigure 1.15: In 2014, BeAnotherLab, an interdisciplinary collective, made “The\nMachine to Be Another” where you can swap bodies with the other gender. Each\nperson wears a VR headset that has cameras mounted on its front. Each therefore\nsees the world from the approximate viewpoint of the other person. They were\nasked to move their hands in coordinated motions so that they see their new body\nmoving appropriately.\n18 S. M. LaValle: Virtual Reality\nFigure 1.16: A ﬂight simulator in use by the US Air Force (photo by Javier Garcia,\nU.S. Air Force). The user sits in a physical cockpit while being surrounded by\ndisplays that show the environment.\nyield feelings of empathy for those caught up in the Syrian crisis of 2015. Some of\nus may have compassion for the plight of others, but it is a much stronger feeling\nto understand their struggle because you have been there before. Figure 1.15\nshows a VR system that allows men and women to swap bodies. Through virtual\nso"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 10,
+    "text": "of others, but it is a much stronger feeling\nto understand their struggle because you have been there before. Figure 1.15\nshows a VR system that allows men and women to swap bodies. Through virtual\nsocieties, many more possibilities can be explored. What if you were 10cm shorter\nthan everyone else? What if you teach your course with a diﬀerent gender? What\nif you were the victim of racial discrimination by the police? Using VR, we can\nimagine many “games of life” where you might not get as far without being in the\n“proper” group.\nEducation In addition to teaching empathy, the ﬁrst-person perspective could\nrevolutionize many areas of education. In engineering, mathematics, and the\nsciences, VR oﬀers the chance to visualize geometric relationships in diﬃcult con-\ncepts or data that are hard to interpret. Furthermore, VR is naturally suited for\npractical training because skills developed in a realistic virtual environment may\ntransfer naturally to the real environment. The motivation is p"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 10,
+    "text": "to interpret. Furthermore, VR is naturally suited for\npractical training because skills developed in a realistic virtual environment may\ntransfer naturally to the real environment. The motivation is particularly high if\nthe real environment is costly to provide or poses health risks. One of the earliest\nand most common examples of training in VR is ﬂight simulation (Figure 1.16)."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 11,
+    "text": "1.2. MODERN VR EXPERIENCES 19\nFigure 1.17: A tour of the Nimrud palace of Assyrian King Ashurnasirpal II, a\nVR experience developed by Learning Sites Inc. and the University of Illinois in\n2016.\nOther examples include ﬁreﬁghting, nuclear power plant safety, search-and-rescue,\nmilitary operations, and medical procedures.\nBeyond these common uses of VR, perhaps the greatest opportunities for VR\neducation lie in the humanities, including history, anthropology, and foreign lan-\nguage acquisition. Consider the diﬀerence between reading a book on the Victo-\nrian era in England and being able to roam the streets of 19th-century London,\nin a simulation that has been painstakingly constructed by historians. We could\neven visit an ancient city that has been reconstructed from ruins (Figure 1.17).\nFascinating possibilities exist for either touring physical museums through a VR\ninterface or scanning and exhibiting artifacts directly in virtual museums. These\nexamples fall under the heading of digi"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 11,
+    "text": "scinating possibilities exist for either touring physical museums through a VR\ninterface or scanning and exhibiting artifacts directly in virtual museums. These\nexamples fall under the heading of digital heritage.\nVirtual prototyping In the real world, we build prototypes to understand\nhow a proposed design feels or functions. Thanks to 3D printing and related tech-\nnologies, this is easier than ever. At the same time, virtual prototyping enables\ndesigners to inhabit a virtual world that contains their prototype (Figure 1.18).\nThey can quickly interact with it and make modiﬁcations. They also have op-\nportunities to bring clients into their virtual world so that they can communicate\ntheir ideas. Imagine you want to remodel your kitchen. You could construct a\nmodel in VR and then explain to a contractor exactly how it should look. Virtual\nprototyping in VR has important uses in many businesses, including real estate,\narchitecture, and the design of aircraft, spacecraft, cars, furniture,"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 11,
+    "text": " a contractor exactly how it should look. Virtual\nprototyping in VR has important uses in many businesses, including real estate,\narchitecture, and the design of aircraft, spacecraft, cars, furniture, clothing, and\n20 S. M. LaValle: Virtual Reality\nFigure 1.18: Architecture is a prime example of where a virtual prototype is\ninvaluable. This demo, called Ty Hedfan, was created by IVR-NATION. The real\nkitchen is above and the virtual kitchen is below."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 12,
+    "text": "1.2. MODERN VR EXPERIENCES 21\nFigure 1.19: A heart visualization system based on images of a real human heart.\nThis was developed by the Jump Trading Simulation and Education Center and\nthe University of Illinois.\nmedical instruments.\nHealth care Although health and safety are challenging VR issues, the tech-\nnology can also help to improve our health. There is an increasing trend toward\ndistributed medicine, in which doctors train people to perform routine medical\nprocedures in remote communities around the world. Doctors can provide guid-\nance through telepresence, and also use VR technology for training. In another\nuse of VR, doctors can immerse themselves in 3D organ models that were gen-\nerated from medical scan data (Figure 1.19). This enables them to better plan\nand prepare for a medical procedure by studying the patient’s body shortly be-\nfore an operation. They can also explain medical options to the patient or his\nfamily so that they may make more informed decisions. In yet a"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 12,
+    "text": "dical procedure by studying the patient’s body shortly be-\nfore an operation. They can also explain medical options to the patient or his\nfamily so that they may make more informed decisions. In yet another use, VR\ncan directly provide therapy to help patients. Examples include overcoming pho-\nbias and stress disorders through repeated exposure, improving or maintaining\ncognitive skills in spite of aging, and improving motor skills to overcome balance,\nmuscular, or nervous system disorders. VR systems could also one day improve\nlongevity by enabling aging people to virtually travel, engage in fun physical ther-\napy, and overcome loneliness by connecting with family and friends through an\ninterface that makes them feel present and included in remote activities.\n22 S. M. LaValle: Virtual Reality\nFigure 1.20: The Microsoft Hololens, 2016, uses advanced see-through display\ntechnology to superimpose graphical images onto the ordinary physical world, as\nperceived by looking through the glass"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 12,
+    "text": "lity\nFigure 1.20: The Microsoft Hololens, 2016, uses advanced see-through display\ntechnology to superimpose graphical images onto the ordinary physical world, as\nperceived by looking through the glasses.\nAugmented and mixed reality In many applications, it is advantageous for\nusers to see the live, real world with some additional graphics superimposed to\nenhance its appearance; see Figure 1.20. This has been referred to as augmented\nreality or mixed reality (both of which we consider to be part of VR in this book).\nBy placing text, icons, and other graphics into the real world, the user could\nleverage the power of the Internet to help with many operations such as navigation,\nsocial interaction, and mechanical maintenance. Many applications to date are\ntargeted at helping businesses to conduct operations more eﬃciently. Imagine a\nfactory environment in which workers see identifying labels above parts that need\nto assembled, or they can look directly inside of a machine to determine pote"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 12,
+    "text": "uct operations more eﬃciently. Imagine a\nfactory environment in which workers see identifying labels above parts that need\nto assembled, or they can look directly inside of a machine to determine potential\nreplacement parts.\nThese applications rely heavily on advanced computer vision techniques, which\nmust identify objects, reconstruct shapes, and identify lighting sources in the real\nworld before determining how to draw virtual objects that appear to be naturally\nembedded. Achieving a high degree of reliability becomes a challenge because\nvision algorithms make frequent errors in unforeseen environments. The real-\nworld lighting conditions must be estimated to determine how to draw the virtual\nobjects and any shadows they might cast onto real parts of the environment and\nother virtual objects. Furthermore, the real and virtual objects may need to be\nperfectly aligned in some use cases, which places strong burdens on both tracking\nand computer vision systems.\nSeveral possibilities exis"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 12,
+    "text": "ects. Furthermore, the real and virtual objects may need to be\nperfectly aligned in some use cases, which places strong burdens on both tracking\nand computer vision systems.\nSeveral possibilities exist for visual displays. A ﬁxed screen should show images"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 13,
+    "text": "1.2. MODERN VR EXPERIENCES 23\nFigure 1.21: Nintendo Pokemon Go is a geolocation-based game from 2016 that\nallows users to imagine a virtual world that is superimposed on to the real world.\nThey can see Pokemon characters only by looking “through” their smartphone\nscreen.\n24 S. M. LaValle: Virtual Reality\n(a) (b)\nFigure 1.22: (a) In 2014, Epic Games created a wild roller coaster ride through vir-\ntual living room. (b) A guillotine simulator was made in 2013 by Andre Berlemont,\nMorten Brunbjerg, and Erkki Trummal. Participants were hit on the neck by\nfriends as the blade dropped, and they could see the proper perspective as their\nheads rolled.\nthat are enhanced through 3D glasses. A digital projector could augment the\nenvironment by shining light onto objects, giving them new colors and textures,\nor by placing text into the real world. A handheld screen, which is part of a\nsmartphone or tablet could be used as a window into the augmented or mixed\nworld. This is the basis of the popular N"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 13,
+    "text": "ures,\nor by placing text into the real world. A handheld screen, which is part of a\nsmartphone or tablet could be used as a window into the augmented or mixed\nworld. This is the basis of the popular Nintendo Pokemon Go game; Figure 1.21.\nThe cases more relevant for this book involve mounting the display on the head.\nIn this case, two main approaches exist. In a see-through display,, the users see\nmost of the real world by simply looking through a transparent material, while\nthe virtual objects appear on the display to disrupt part of the view. Recent\nprototype headsets with advanced see-through display technology include Google\nGlass, Microsoft Hololens, and Magic Leap. Achieving high resolution, wide ﬁeld\nof view, and the ability to block out incoming light remain signiﬁcant challenges\nfor aﬀordable consumer-grade devices; however, it may become well-solved within\na few years. An alternative is a pass-through display, which sends images from an\noutward-facing camera to a standard scre"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 13,
+    "text": "r aﬀordable consumer-grade devices; however, it may become well-solved within\na few years. An alternative is a pass-through display, which sends images from an\noutward-facing camera to a standard screen inside of the headset. Pass-through\ndisplays overcome current see-through display problems, but instead suﬀer from\nlatency, optical distortion, color distortion, and limited dynamic range.\nNew human experiences Finally, the point might be to simply provide a new\nhuman experience. Through telepresence, people can try experiences through the\neyes of robots or other people. However, we can go further by giving people\nexperiences that are impossible (or perhaps deadly) in the real world. Most often,\nartists are the ones leading this eﬀort. The Birdly experience of human ﬂying"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 14,
+    "text": "1.3. HISTORY REPEATS 25\n(Figure 1.1) was an excellent example. Figure 1.22 shows two more. What if we\nchange our scale? Imagine being 2mm tall and looking ants right in the face.\nCompare that to being 50m tall and towering over a city while people scream and\nrun from you. What if we simulate the eﬀect of drugs in your system? What if\nyou could become your favorite animal? What if you became a piece of food? The\ncreative possibilities for artists seem to be endless. We are limited only by what\nour bodies can comfortably handle. Exciting adventures lie ahead!\n1.3 History Repeats\nStaring at rectangles How did we arrive to VR as it exists today? We start\nwith a history that predates what most people would consider to be VR, but\nincludes many aspects crucial to VR that have been among us for tens of thousands\nof years. Long ago, our ancestors were trained to look at the walls and imagine a\n3D world that is part of a story. Figure 1.23 shows some examples of this. Cave\npaintings, such as the"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 14,
+    "text": "ns of thousands\nof years. Long ago, our ancestors were trained to look at the walls and imagine a\n3D world that is part of a story. Figure 1.23 shows some examples of this. Cave\npaintings, such as the one shown in Figure 1.23(a) from 30,000 years ago. Figure\n1.23(b) shows a painting from the European Middle Ages. Similar to the cave\npainting, it relates to military conﬂict, a fascination of humans regardless of the\nera or technology. There is much greater detail in the newer painting, leaving\nless to the imagination; however, the drawing perspective is comically wrong.\nSome people seem short relative to others, rather than being further away. The\nrear portion of the fence looks incorrect. Figure 1.23(c) shows a later painting in\nwhich the perspective has been meticulously accounted for, leading to a beautiful\npalace view that requires no imagination for us to perceive it as “3D”. By the 19th\ncentury, many artists had grown tired of such realism and started the controversial\nimpressioni"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 14,
+    "text": "ading to a beautiful\npalace view that requires no imagination for us to perceive it as “3D”. By the 19th\ncentury, many artists had grown tired of such realism and started the controversial\nimpressionist movement, an example of which is shown in Figure 1.23(d). Such\npaintings leave more to the imagination of the viewer, much like the earlier cave\npaintings.\nMoving pictures Once humans were content with staring at rectangles on the\nwall, the next step was to put them into motion. The phenomenon of stroboscopic\napparent motion is the basis for what we call movies or motion pictures today.\nFlipping quickly through a sequence of pictures gives the illusion of motion, even\nat a rate as low as two pictures per second. Above ten pictures per second,\nthe motion even appears to be continuous, rather than perceived as individual\npictures. One of the earliest examples of this eﬀect is the race horse movie created\nby Eadward Muybridge in 1878 at the request of Leland Stanford (yes, that one!);\nsee "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 14,
+    "text": " than perceived as individual\npictures. One of the earliest examples of this eﬀect is the race horse movie created\nby Eadward Muybridge in 1878 at the request of Leland Stanford (yes, that one!);\nsee Figure 1.24.\nMotion picture technology quickly improved, and by 1896, a room full of spec-\ntators in a movie theater screamed in terror as a short ﬁlm of a train pulling into\na station convinced them that the train was about to crash into them (Figure\n1.25(a)). There was no audio track. Such a reaction seems ridiculous for anyone\nwho has been to a modern movie theater. As audience expectations increased,\n26 S. M. LaValle: Virtual Reality\n(a) (b)\n(c) (d)\nFigure 1.23: (a) A 30,000-year-old painting from the Bhimbetka rock shelters in In-\ndia (photo by Archaelogical Survey of India). (b) An English painting from around\n1470 that depicts John Ball encouraging Wat Tyler rebels (unknown artist). (c)\nA painting by Hans Vredeman de Vries in 1596. (d) An impressionist painting by\nClaude Monet in 18"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 14,
+    "text": "sh painting from around\n1470 that depicts John Ball encouraging Wat Tyler rebels (unknown artist). (c)\nA painting by Hans Vredeman de Vries in 1596. (d) An impressionist painting by\nClaude Monet in 1874.\nso had the degree of realism produced by special eﬀects. In 1902, viewers were\ninspired by a Journey to the Moon (Figure 1.25(b)), but by 2013, an extremely\nhigh degree of realism seemed necessary to keep viewers believing (Figure 1.25(c)\nand 1.25(d)).\nAt the same time, motion picture audiences have been willing to accept lower\ndegrees of realism. One motivation, as for paintings, is to leave more to the imag-\nination. The popularity of animation (also called anime or cartoons) is a prime\nexample (Figure 1.26). Even within the realm of animations, a similar trend has\nemerged as with motion pictures in general. Starting from simple line drawings in\n1908 with Fantasmagorie (Figure 1.26(a)), greater detail appears in 1928 with the\nintroduction of Mickey Mouse(Figure 1.26(b)). By 2003, ani"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 14,
+    "text": " pictures in general. Starting from simple line drawings in\n1908 with Fantasmagorie (Figure 1.26(a)), greater detail appears in 1928 with the\nintroduction of Mickey Mouse(Figure 1.26(b)). By 2003, animated ﬁlms achieved\na much higher degree of realism (Figure 1.26(c)); however, excessively simple an-\nimations have also enjoyed widespread popularity (Figure 1.26(d))."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 15,
+    "text": "1.3. HISTORY REPEATS 27\nFigure 1.24: This 1878 Horse in Motion motion picture by Eadward Muybridge,\nwas created by evenly spacing 24 cameras along a track and triggering them by\ntrip wire as the horse passes. The animation was played on a zoopraxiscope, which\nwas a precursor to the movie projector, but was mechanically similar to a record\nplayer.\nToward convenience and portability Further motivations for accepting lower\nlevels of realism are cost and portability. As shown in Figure 1.27, families were\nwilling to gather in front of a television to watch free broadcasts in their homes,\neven though they could go to theaters and watch high-resolution, color, panoramic,\nand 3D movies at the time. Such tiny, blurry, black-and-white television sets seem\ncomically intolerable with respect to our current expectations. The next level of\nportability is to carry the system around with you. Thus, the progression is from:\n1) having to go somewhere to watch it, to 2) being able to watch it in your ho"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 15,
+    "text": "urrent expectations. The next level of\nportability is to carry the system around with you. Thus, the progression is from:\n1) having to go somewhere to watch it, to 2) being able to watch it in your home,\nto 3) being able to carry it anywhere. Whether pictures, movies, phones, com-\nputers, or video games, the same progression continues. We can therefore expect\nthe same for VR systems. At the same time, note that the gap is closing between\nthese levels: The quality we expect from a portable device is closer than ever\nbefore to the version that requires going somewhere to experience it.\n28 S. M. LaValle: Virtual Reality\n(a) (b)\n(c) (d)\nFigure 1.25: A progression of special eﬀects: (a) Arrival of a Train at La Ciotat\nStation, 1896. (b) A Trip to the Moon, 1902. (c) The movie 2001, from 1968. (d)\nGravity, 2013.\nVideo games Motion pictures yield a passive, third-person experience, in con-\ntrast to video games which are closer to a ﬁrst-person experience by allowing us\nto interact with him. R"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 15,
+    "text": "d)\nGravity, 2013.\nVideo games Motion pictures yield a passive, third-person experience, in con-\ntrast to video games which are closer to a ﬁrst-person experience by allowing us\nto interact with him. Recall from Section 1.1 the diﬀerences between open-loop\nand closed-loop VR. Video games are an important step toward closed-loop VR,\nwhereas motion pictures are open-loop. As shown in Figure 1.28, we see the\nsame trend from simplicity to improved realism and then back to simplicity. The\nearliest games, such as Pong and Donkey Kong, left much to the imagination.\nFirst-person shooter (FPS) games such as Doom gave the player a ﬁrst-person\nperspective and launched a major campaign over the following decade toward\nhigher quality graphics and realism. Assassin’s Creed shows a typical scene from\na modern, realistic video game. At the same time, wildly popular games have\nemerged by focusing on simplicity. Angry Birds looks reminiscent of games from\nthe 1980s, and Minecraft allows users to create a"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 15,
+    "text": "dern, realistic video game. At the same time, wildly popular games have\nemerged by focusing on simplicity. Angry Birds looks reminiscent of games from\nthe 1980s, and Minecraft allows users to create and inhabit worlds composed\nof course blocks. Note that reduced realism often leads to simpler engineering\nrequirements; in 2015, an advanced FPS game might require a powerful PC and\ngraphics card, whereas simpler games would run on a basic smartphone. Repeated\nlesson: Don’t assume that more realistic is better!"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 16,
+    "text": "1.3. HISTORY REPEATS 29\n(a) (b)\n(c) (d)\nFigure 1.26: A progression of cartoons: (a) Emile Cohl, Fantasmagorie, 1908. (b)\nMickey Mouse in Steamboat Willie, 1928. (c) The Clone Wars Series, 2003. (d)\nSouth Park, 1997.\nBeyond staring at a rectangle The concepts so far are still closely centered\non staring at a rectangle that is ﬁxed on a wall. Two important steps come next:\n1) Presenting a separate picture to each eye to induce a “3D” eﬀect. 2) Increasing\nthe ﬁeld of view so that the user is not distracted by the stimulus boundary.\nOne way our brains infer the distance of objects from our eyes is by stereopsis.\nInformation is gained by observing and matching features in the world that are\nvisible to both the left and right eyes. The diﬀerences between their images on\nthe retina yield cues about distances; keep in mind that there are many more\nsuch cues, which are explained in Section 6.1. The ﬁrst experiment that showed\nthe 3D eﬀect of stereopsis was performed in 1838 by Charles Wheatston"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 16,
+    "text": "ut distances; keep in mind that there are many more\nsuch cues, which are explained in Section 6.1. The ﬁrst experiment that showed\nthe 3D eﬀect of stereopsis was performed in 1838 by Charles Wheatstone in a\nsystem called the stereoscope (Figure 1.29(a)). By the 1930s, a portable version\nbecame a successful commercial product known to this day as the View-Master\n(Figure 1.29(b)). Pursuing this idea further led to Sensorama, which added motion\npictures, sound, vibration, and even smells to the experience (Figure 1.29(c)). An\nunfortunate limitation of these designs is requiring that the viewpoint is ﬁxed with\n30 S. M. LaValle: Virtual Reality\nFigure 1.27: Although movie theaters with large screens were available, families\nwere also content to gather around television sets that produced a viewing quality\nthat would be unbearable by current standards, as shown in this photo from 1958.\nrespect to the picture. If the device is too large, then the user’s head also becomes\nﬁxed in the world. An"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 16,
+    "text": "ing quality\nthat would be unbearable by current standards, as shown in this photo from 1958.\nrespect to the picture. If the device is too large, then the user’s head also becomes\nﬁxed in the world. An alternative has been available in movie theaters since the\n1950s. Stereopsis was achieved when participants wore special glasses that select\na diﬀerent image for each eye using polarized light ﬁlters. This popularized 3D\nmovies, which are viewed the same way in the theaters today.\nAnother way to increase the sense of immersion and depth is to increase the\nﬁeld of view. The Cinerama system from the 1950s oﬀered a curved, wide ﬁeld\nof view that is similar to the curved, large LED (Light-Emitting Diode) displays\noﬀered today (Figure 1.29(d)). Along these lines, we could place screens all around\nus. This idea led to one important family of VR systems called the CAVE, which\nwas introduced in 1992 at the University of Illinois [6] (Figure 1.30(a)). The user\nenters a room in which video is proje"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 16,
+    "text": "us. This idea led to one important family of VR systems called the CAVE, which\nwas introduced in 1992 at the University of Illinois [6] (Figure 1.30(a)). The user\nenters a room in which video is projected onto several walls. The CAVE system\nalso oﬀers stereoscopic viewing by presenting diﬀerent images to each eye using\npolarized light and special glasses. Often, head tracking is additionally performed\nto allow viewpoint-dependent video to appear on the walls.\nVR headsets Once again, the trend toward portability appears. An impor-\ntant step for VR was taken in 1968 with the introduction of Ivan Sutherland’s"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 17,
+    "text": "1.3. HISTORY REPEATS 31\n(a) (b)\n(c) (d)\n(e) (f)\nFigure 1.28: A progression of video games: (a) Atari’s Pong, 1972. (b) Nintendo’s\nDonkey Kong, 1981. (c) id Software’s Doom, 1993. (d) Ubisoft’s Assassin’s Creed\nUnity, 2014. (e) Rovio Entertainment’s Angry Birds, 2009. (f) Markus “Notch”\nPersson’s Minecraft, 2011.\n32 S. M. LaValle: Virtual Reality\n(a) (b)\n(c) (d)\nFigure 1.29: (a) The ﬁrst stereoscope, developed by Charles Wheatstone in 1838,\nused mirrors to present a diﬀerent image to each eye; the mirrors were replaced\nby lenses soon afterward. (b) The View-Master is a mass-produced stereoscope\nthat has been available since the 1930s. (c) In 1957, Morton Heilig’s Sensorama\nadded motion pictures, sound, vibration, and even smells to the experience. (d)\nIn competition to stereoscopic viewing, Cinerama oﬀered a larger ﬁeld of view.\nLarger movie screens caused the popularity of 3D movies to wane in the 1950s."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 17,
+    "text": " Cinerama oﬀered a larger ﬁeld of view.\nLarger movie screens caused the popularity of 3D movies to wane in the 1950s."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 18,
+    "text": "1.3. HISTORY REPEATS 33\n(a) (b)\n(c) (d)\n(e) (f)\nFigure 1.30: (a) CAVE virtual environment, Illinois Simulator Laboratory, Beck-\nman Institute, University of Illinois at Urbana-Champaign, 1992 (photo by Hank\nKaczmarski). (b) Sutherland’s Ultimate Display, 1968. (c) VPL Eyephones,\n1980s. (d) Virtuality gaming, 1990s. (e) Nintendo Virtual Boy, 1995. (f) Oculus\nRift, 2016.\n34 S. M. LaValle: Virtual Reality\nFigure 1.31: Second Life was introduced in 2003 as a way for people to social-\nize through avatars and essentially build a virtual world to live in. Shown here\nis the author giving a keynote address at the 2014 Opensimulator Community\nConference. The developers build open source software tools for constructing and\nhosting such communities of avatars with real people behind them.\nUltimate Display, which leveraged the power of modern displays and computers\n(Figure 1.30(b)) [22, 23]. He constructed what is widely considered to be the ﬁrst\nVR headset. As the user turns his head, the images p"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 18,
+    "text": "play, which leveraged the power of modern displays and computers\n(Figure 1.30(b)) [22, 23]. He constructed what is widely considered to be the ﬁrst\nVR headset. As the user turns his head, the images presented on the screen are\nadjusted to compensate so that the virtual objects appear to be ﬁxed in space.\nThis yielded the ﬁrst glimpse of an important concept in this book: The percep-\ntion of stationarity. To make an object appear to be stationary while you move\nyour sense organ, the device producing the stimulus must change its output to\ncompensate for the motion. This requires sensors and tracking systems to become\npart of the VR system. Commercial VR headsets started appearing in the 1980s\nwith Jaron Lanier’s company VPL, thereby popularizing the image of goggles and\ngloves; Figure 1.30(c). In the 1990s, VR-based video games appeared in arcades\n(Figure 1.30(d)) and in home units (Figure 1.30(e). The experiences were not\ncompelling or comfortable enough to attract mass interest. Howeve"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 18,
+    "text": "). In the 1990s, VR-based video games appeared in arcades\n(Figure 1.30(d)) and in home units (Figure 1.30(e). The experiences were not\ncompelling or comfortable enough to attract mass interest. However, the current\ngeneration of VR headset leverages the widespread availability of high resolution\nscreens and sensors, due to the smartphone industry, to oﬀer lightweight, low-\ncost, high-ﬁeld-of-view headsets, such as the Oculus Rift (Figure 1.30(f)). This\nhas greatly improved the quality of VR experiences while signiﬁcantly lowering\nthe barrier of entry for developers and hobbyists. This also caused a recent ﬂood\nof interest in VR technology and applications."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 19,
+    "text": "1.3. HISTORY REPEATS 35\nBringing people together We have so far neglected an important aspect,\nwhich is human-to-human or social interaction. We use formats such as a live\ntheater performance, a classroom, or a lecture hall for a few people to communi-\ncate with or entertain a large audience. We write and read novels to tell stories\nto each other. Prior to writing, skilled storytellers would propagate experiences\nto others, including future generations. We have communicated for centuries by\nwriting letters to each other. More recent technologies have allowed us to interact\ndirectly without delay. The audio part has been transmitted through telephones\nfor over a century, and now the video part is transmitted as well through videocon-\nferencing over the Internet. At the same time, simple text messaging has become\na valuable part of our interaction, providing yet another example of a preference\nfor decreased realism. Communities of online users who interact through text\nmessages over the "
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 19,
+    "text": "t messaging has become\na valuable part of our interaction, providing yet another example of a preference\nfor decreased realism. Communities of online users who interact through text\nmessages over the Internet have been growing since the 1970s. In the context\nof games, early Multi-User Dungeons (MUDs) grew into Massively Multiplayer\nOnline Games (MMORPGs) that we have today. In the context of education, the\nPLATO system from the University of Illinois was the ﬁrst computer-assisted in-\nstruction system, which included message boards, instant messaging, screen shar-\ning, chat rooms, and emoticons. This was a precursor to many community-based,\non-line learning systems, such as the Khan Academy and Coursera. The largest\namount of online social interaction today occurs through Facebook apps, which\ninvolve direct communication through text along with the sharing of pictures,\nvideos, and links.\nReturning to VR, we can create avatar representations of ourselves and “live”\ntogether in virtual e"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 19,
+    "text": "ich\ninvolve direct communication through text along with the sharing of pictures,\nvideos, and links.\nReturning to VR, we can create avatar representations of ourselves and “live”\ntogether in virtual environments, as is the case with Second Life and Opensim-\nulator 1.31. Without being limited to staring at rectangles, what kinds of soci-\neties will emerge with VR? Popular science ﬁction novels have painted a thrilling,\nyet dystopian future of a world where everyone prefers to interact through VR\n[5, 7, 21]. It remains to be seen what the future will bring.\nAs the technologies evolve over the years, keep in mind the power of simplicity\nwhen making a VR experience. In some cases, maximum realism may be im-\nportant; however, leaving much to the imagination of the users is also valuable.\nAlthough the technology changes, one important invariant is that humans are still\ndesigned the same way. Understanding how our senses, brains, and bodies work\nis crucial to understanding the fundamentals of"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 19,
+    "text": "gh the technology changes, one important invariant is that humans are still\ndesigned the same way. Understanding how our senses, brains, and bodies work\nis crucial to understanding the fundamentals of VR systems.\nFurther reading\nEach chapter of this book concludes with pointers to additional, related literature that\nmight not have been mentioned in the preceding text. Numerous books have been\nwritten on VR. A couple of key textbooks that precede the consumer VR revolution\nare Understanding Virtual Reality by W. R. Sherman and A. B. Craig, 2002 [19] and\n3D User Interfaces by D. A. Bowman et al., 2005 [2]. Books based on the current\ntechnology include [11, 12]. For a survey of the concept of reality, see [26]. For recent\ncoverage of augmented reality that is beyond the scope of this book, see [18].\n1.3. HISTORY REPEATS i\nA vast amount of research literature has been written on VR. Unfortunately, there\nis a considerable recognition gap in the sense that current industry approaches to con-"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 19,
+    "text": "e [18].\n1.3. HISTORY REPEATS i\nA vast amount of research literature has been written on VR. Unfortunately, there\nis a considerable recognition gap in the sense that current industry approaches to con-\nsumer VR appear to have forgotten the longer history of VR research. Many of the\nissues being raised today and methods being introduced in industry were well addressed\ndecades earlier, albeit with older technological components. Much of the earlier work\nremains relevant today and is therefore worth studying carefully. An excellent starting\nplace is the Handbook on Virtual Environments, 2015 [8], which contains dozens of re-\ncent survey articles and thousands of references to research articles. More recent works\ncan be found in venues that publish papers related to VR. Browsing through recent\npublications in these venues may be useful: IEEE Virtual Reality (IEEE VR), IEEE In-\nternational Conference on Mixed and Augmented Reality (ISMAR), ACM SIGGRAPH\nConference, ACM Symposium on Applied Pe"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 19,
+    "text": "publications in these venues may be useful: IEEE Virtual Reality (IEEE VR), IEEE In-\nternational Conference on Mixed and Augmented Reality (ISMAR), ACM SIGGRAPH\nConference, ACM Symposium on Applied Perception, ACM SIGCHI Conference, IEEE\nSymposium of 3D User Interfaces, Journal of Vision, Presence: Teleoperators and Vir-\ntual Environments."
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 20,
+    "text": "ii S. M. LaValle: Virtual Reality\nBibliography\n[1] Z. M. Aghajan, L. Acharya, J. J. Moore, J. D. Cushman, C. Vuong, and\nM. R. Mehta. Impaired spatial selectivity and intact phase precession in\ntwo-dimensional virtual reality. Nature Neuroscience, 18(1):121–128, 2015.\n[2] D. A. Bowman, E. Kruijﬀ, J. J. LaViola, and I. Poupyrev. 3D User Interfaces.\nAddison-Wesley, Boston, MA, 2005.\n[3] N. C. Burbules. Rethinking the virtual. In J. Weiss, J. Nolan, and P. Trifonas,\neditors, The International Handbook of Virtual Learning Environments, pages\n3–24. Kluwer Publishers, Dordrecht, 2005.\n[4] G. Chen, J. A. King, N. Burgess, and J. O’Keefe. How vision and movement\ncombine in the hippocampal place code. Proceedings of the National Academy\nof Science USA, 110(1):378–383, 2013.\n[5] E. Cline. Ready Player One. Random House, 2011.\n[6] C. Cruz-Neira, D. J. SAndin, T. A. DeFanti, R. V. Kenyon, and J. C. Hart.\nThe CAVE: Audio visual experience automatic virtual environment. Com-\nmunications of the ACM, 3"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 20,
+    "text": "r One. Random House, 2011.\n[6] C. Cruz-Neira, D. J. SAndin, T. A. DeFanti, R. V. Kenyon, and J. C. Hart.\nThe CAVE: Audio visual experience automatic virtual environment. Com-\nmunications of the ACM, 35(6):64–72, 1992.\n[7] W. Gibson. Neuromancer. Ace Books, 1984.\n[8] K. S. Hale and K. M. Stanney. Handbook of Virtual Environments, 2nd\nEdition. CRC Press, Boca Raton, FL, 2015.\n[9] C. D. Harvey, F. Collman, D. A. Dombeck, and D. W. Tank. Intracellu-\nlar dynamics of hippocampal place cells during virtual navigation. Nature,\n461:941–946, 2009.\n[10] P. Hoberman, D. M. Krum, E. A. Suma, and M. Bolas. Immersive training\ngames for smartphone-based head mounted displays. In IEEE Virtual Reality\nShort Papers and Posters, 2012.\n[11] J. Jerald. The VR Book. Association of Computer Machinery and Morgan\n& Claypool Publishers, 2015.\n[12] J. Linowes. Unity Virtual Reality Projects. Packt, Birmingham, UK, 2015.\niii"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 20,
+    "text": " Claypool Publishers, 2015.\n[12] J. Linowes. Unity Virtual Reality Projects. Packt, Birmingham, UK, 2015.\niii"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 21,
+    "text": "iv BIBLIOGRAPHY\n[13] P. Milgram, H. Takemura, A. Utsumi, and F. Kishino. Augmented reality:\nA class of displays on the reality-virtuality continuum. In Proceedings of\nTelemanipulator and Telepresence Technologies, 1994.\n[14] E. I. Moser, E. Kropﬀ, and M.-B. Moser. Place cells, grid cells, and the brain’s\nspatial representation system. Annual Reviews of Neuroscience, 31:69–89,\n2008.\n[15] D. Nitz. A place for motion in mapping. Nature Neuroscience, 18:6–7, 2010.\n[16] J. O’Keefe and J. Dosytovsky. The hippocampus as a spatial map. prelim-\ninary evidence from unit activity in the freely-moving rat. Brain Research,\n34(1):171–175, 1971.\n[17] J. L. Olson, D. M. Krum, E. A. Suma, and M. Bolas. A design for a\nsmartphone-based head mounted display. In Proceedings IEEE Virtual Real-\nity Conference, pages 233–234, 2011.\n[18] D. Schmalsteig and T. H¨ollerer. Augmented Reality: Principles and Practice.\nMendeley Ltd., London, 2015.\n[19] W. R. Sherman and A. B. Craig. Understanding Virtual Reality: In"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 21,
+    "text": "ages 233–234, 2011.\n[18] D. Schmalsteig and T. H¨ollerer. Augmented Reality: Principles and Practice.\nMendeley Ltd., London, 2015.\n[19] W. R. Sherman and A. B. Craig. Understanding Virtual Reality: Interface,\nApplication, and Design. Morgan Kaufmann, San Francisco, CA, 2002.\n[20] A. Steed and S. Julier. Design and implementation of an immersive vir-\ntual reality system based on a smartphone platform. In Proceedings IEEE\nSymposium on 3D User Interfaces, 2013.\n[21] N. Stephenson. Snow Crash. Bantam Books, 1996.\n[22] I. E. Sutherland. The ultimate display. In Proceedings of the IFIP Congress,\npages 506–508, 1965.\n[23] I. E. Sutherland. A head-mounted three dimensional display. In Proceedings\nof AFIPS, pages 757–764, 1968.\n[24] K. Thurley and A. Ayaz. Virtual reality systems for rodents. Current Zoology,\n63(1), 2017.\n[25] S. T. von Soemmerring. ¨Uber das Organ der Seele. K¨onigsberg, 1796. With\nafterword by Immanuel Kant.\n[26] J. Westerhoﬀ. Reality: A Very Short Introduction. Oxford Univer"
+  },
+  {
+    "subject": "VR",
+    "file": "VR CHAPTER 1 INTRODUCTION.pdf",
+    "page": 21,
+    "text": "nt Zoology,\n63(1), 2017.\n[25] S. T. von Soemmerring. ¨Uber das Organ der Seele. K¨onigsberg, 1796. With\nafterword by Immanuel Kant.\n[26] J. Westerhoﬀ. Reality: A Very Short Introduction. Oxford University Press,\nOxford, UK, 2011."
+  },
+  {
+    "subject": "VR",
+    "file": "Virtual Reality MCQs.docx",
+    "page": null,
+    "text": "Virtual Reality – Chapter 1: MCQs with Answers\nBased on your uploaded PDF\nB.Tech Level\nChapter: Introduction\nBook: Virtual Reality – Steven M. LaValle\nTotal Questions: 15\nType: Multiple Choice Questions\nThese questions are prepared from your uploaded Chapter 1, not from general VR topics.\nSection 1: Introduction to Virtual Reality\nQ1. What is the full form of VR?\nA. Visual Reality\nB. Virtual Reality\nC. Video Reality\nD. Virtual Research\nCorrect Answer: B. Virtual Reality\nQ2. Who is the author of the book Virtual Reality used in your PDF?\nA. Jaron Lanier\nB. Steven M. LaValle\nC. Charles Wheatstone\nD. Morton Heilig\nCorrect Answer: B. Steven M. LaValle\nQ3. What is the main purpose of Virtual Reality according to the chapter?\nA. To increase computer speed\nB. To induce targeted behavior using artificial sensory stimulation\nC. To store information\nD. To create websites\nCorrect Answer: B. To induce targeted behavior using artificial sensory stimulation\nQ4. How many key components are mentioned "
+  },
+  {
+    "subject": "VR",
+    "file": "Virtual Reality MCQs.docx",
+    "page": null,
+    "text": "ificial sensory stimulation\nC. To store information\nD. To create websites\nCorrect Answer: B. To induce targeted behavior using artificial sensory stimulation\nQ4. How many key components are mentioned in the definition of VR?\nA. Two\nB. Three\nC. Four\nD. Five\nCorrect Answer: C. Four\nQ5. Which of the following is a key component of VR?\nA. Artificial sensory stimulation\nB. Data storage\nC. Programming language\nD. Database management\nCorrect Answer: A. Artificial sensory stimulation\nSection 2: VR Concepts\nQ6. What does awareness mean in the definition of VR?\nA. The user understands every technical process\nB. The organism has little or no awareness of the interference\nC. The user switches off the computer\nD. The user writes software\nCorrect Answer: B. The organism has little or no awareness of the interference\nQ7. What is an open-loop VR system?\nA. Sensory stimulation depends on user actions\nB. Sensory stimulation does not depend on user actions\nC. The system has no display\nD. The system has n"
+  },
+  {
+    "subject": "VR",
+    "file": "Virtual Reality MCQs.docx",
+    "page": null,
+    "text": " interference\nQ7. What is an open-loop VR system?\nA. Sensory stimulation depends on user actions\nB. Sensory stimulation does not depend on user actions\nC. The system has no display\nD. The system has no software\nCorrect Answer: B. Sensory stimulation does not depend on user actions\nQ8. What is a closed-loop VR system?\nA. The user has partial control over sensory stimulation\nB. The user cannot interact\nC. The system is switched off\nD. The system only plays audio\nCorrect Answer: A. The user has partial control over sensory stimulation\nQ9. What does AR stand for?\nA. Artificial Reality\nB. Augmented Reality\nC. Advanced Reality\nD. Actual Reality\nCorrect Answer: B. Augmented Reality\nQ10. What is telepresence?\nA. Feeling like you are somewhere else in the real world\nB. Creating computer viruses\nC. Storing data in a computer\nD. Writing computer programs\nCorrect Answer: A. Feeling like you are somewhere else in the real world\nSection 3: Modern VR Experiences\nQ11. Which application allows users to"
+  },
+  {
+    "subject": "VR",
+    "file": "Virtual Reality MCQs.docx",
+    "page": null,
+    "text": "Storing data in a computer\nD. Writing computer programs\nCorrect Answer: A. Feeling like you are somewhere else in the real world\nSection 3: Modern VR Experiences\nQ11. Which application allows users to explore remote locations through panoramic images?\nA. Microsoft Excel\nB. Google Street View\nC. Notepad\nD. PowerPoint\nCorrect Answer: B. Google Street View\nQ12. Which is an important application of VR in education?\nA. Practical training and visualization\nB. Only sending emails\nC. Only storing files\nD. Printing documents\nCorrect Answer: A. Practical training and visualization\nQ13. What is virtual prototyping?\nA. Creating and interacting with a design in a virtual environment\nB. Printing a document\nC. Sending an email\nD. Installing an operating system\nCorrect Answer: A. Creating and interacting with a design in a virtual environment\nSection 4: History of VR\nQ14. Who developed the first stereoscope in 1838?\nA. Morton Heilig\nB. Charles Wheatstone\nC. Steven M. LaValle\nD. Jaron Lanier\nCorrect An"
+  },
+  {
+    "subject": "VR",
+    "file": "Virtual Reality MCQs.docx",
+    "page": null,
+    "text": "with a design in a virtual environment\nSection 4: History of VR\nQ14. Who developed the first stereoscope in 1838?\nA. Morton Heilig\nB. Charles Wheatstone\nC. Steven M. LaValle\nD. Jaron Lanier\nCorrect Answer: B. Charles Wheatstone\nQ15. Who developed Sensorama in 1957?\nA. Morton Heilig\nB. Charles Wheatstone\nC. Jaron Lanier\nD. Palmer Luckey\nCorrect Answer: A. Morton Heilig\nAnswer Key – Quick Revision\nTest Your Knowledge\nMini VR Quiz\n5 Questions\n1. What is the full form of VR?\nVirtual Reality\nVisual Research\nVideo Reality\nVirtual Research\n2. How many key components are in the VR definition?\n2\n3\n4\n5\n3. Which system allows partial user control over sensory stimulation?\nOpen-loop\nClosed-loop\nOffline\nPassive\n4. Who developed Sensorama?\nJaron Lanier\nMorton Heilig\nCharles Wheatstone\nSteven LaValle\n5. What does AR stand for?\nArtificial Reality\nAugmented Reality\nAdvanced Research\nActual Reality\nSubmit Answers\n\n"
+  },
+  {
+    "subject": "VR",
+    "file": "Virtual Reality MCQs.docx",
+    "page": null,
+    "text": "What does AR stand for?\nArtificial Reality\nAugmented Reality\nAdvanced Research\nActual Reality\nSubmit Answers\n\n"
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 1,
+    "text": "INTERNET OF THINGS (IoT)\nB.Tech Study Notes: Introduction and Important Topics\nPurpose: Introductory study material for organizing a B.Tech Internet of Things knowledge folder. These are general\nlearning notes, not an official university syllabus. Match the topics with Professor Ayesha's prescribed syllabus\nbefore using them for course assessment.\n1. Introduction to the Internet of Things\nThe Internet of Things (IoT) is a network of physical objects—often called smart objects or devices—that contain\nsensors, software, processing capability, and network connectivity. These devices collect data from their\nsurroundings, exchange information, and may take actions automatically or with human supervision.\nExample: A smart irrigation system measures soil moisture. When the soil becomes dry, the system can notify a\nfarmer or activate a water pump according to its settings.\n2. Basic Characteristics of IoT\n Connectivity: devices communicate through wired or wireless networks.\n Sensing: sensors"
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 1,
+    "text": "ystem can notify a\nfarmer or activate a water pump according to its settings.\n2. Basic Characteristics of IoT\n Connectivity: devices communicate through wired or wireless networks.\n Sensing: sensors collect information such as temperature, light, motion, or humidity.\n Data processing: a device, gateway, or cloud platform processes collected data.\n Actuation: actuators perform actions, such as switching a motor or opening a valve.\n Unique identification: devices can be identified and addressed within a system.\n Scalability: an IoT system may support a small number or a very large number of devices.\n Security and privacy: devices and data need protection against unauthorized access.\n3. Main Components of an IoT System\nSensors\nMeasure physical conditions, for example temperature, pressure, or movement.\nActuators\nCreate physical actions, for example a motor, relay, or valve.\nController / embedded device\nReads sensor values and controls local operations.\nConnectivity\nTransfers data u"
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 1,
+    "text": "ure, or movement.\nActuators\nCreate physical actions, for example a motor, relay, or valve.\nController / embedded device\nReads sensor values and controls local operations.\nConnectivity\nTransfers data using technologies such as Wi-Fi, Bluetooth Low Energy, Zigbee, or cellular networks.\nGateway\nConnects local devices to other networks or cloud services and may translate protocols.\nCloud / edge platform\nStores, processes, and analyses data. Edge processing happens close to the devices.\nUser interface\nA mobile app, dashboard, or web interface used to monitor and control the system."
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 2,
+    "text": "4. Important IoT Topics for B.Tech\nIoT architecture\nPerception/device layer, network/communication layer, processing or middleware layer, and application layer. Layer\nnames and models can vary by textbook.\nSensors and actuators\nTypes, working principles, characteristics, calibration, and interfacing.\nEmbedded systems and controllers\nMicrocontrollers, development boards, GPIO, analog and digital input/output.\nCommunication technologies\nWi-Fi, Bluetooth/BLE, Zigbee, RFID, NFC, LoRaWAN, and cellular IoT.\nIoT protocols\nMQTT, CoAP, HTTP/REST, and the roles of publish/subscribe and request/response communication.\nAddressing and identification\nDevice identity, IPv4/IPv6 basics, and the role of IP networking.\nData management\nData collection, storage, filtering, visualization, and basic analytics.\nCloud and edge computing\nCloud services, edge gateways, latency, bandwidth, and processing location.\nIoT security and privacy\nAuthentication, authorization, encryption, secure updates, access control,"
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 2,
+    "text": "Cloud and edge computing\nCloud services, edge gateways, latency, bandwidth, and processing location.\nIoT security and privacy\nAuthentication, authorization, encryption, secure updates, access control, and data privacy.\nApplications\nSmart homes, healthcare monitoring, agriculture, industry, smart cities, and environmental monitoring.\nIoT system design\nRequirements, block diagrams, component selection, prototyping, testing, and deployment.\nChallenges\nPower use, connectivity loss, interoperability, scalability, reliability, cost, and security.\n5. Simple IoT System Example: Smart Room\nA temperature sensor measures room temperature. A microcontroller reads the sensor value and sends it through\nWi-Fi to a dashboard. The user can view the reading on a phone. If configured, the controller can also operate a fan\nthrough a suitable relay or control circuit.\nFlow: Sensor → Controller → Network / Gateway → Cloud or Dashboard → User (and optional actuator control).\n6. Short Revision Questions\n1 Def"
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 2,
+    "text": " operate a fan\nthrough a suitable relay or control circuit.\nFlow: Sensor → Controller → Network / Gateway → Cloud or Dashboard → User (and optional actuator control).\n6. Short Revision Questions\n1 Define the Internet of Things.\n2 List any five characteristics of IoT.\n3 Differentiate between a sensor and an actuator."
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 3,
+    "text": "4 What is the role of an IoT gateway?\n5 Write short notes on MQTT and CoAP.\n6 Explain the difference between cloud computing and edge computing in IoT.\n7 List four applications of IoT.\n8 Why are authentication and encryption important in IoT?\n9 Draw and explain a basic IoT system architecture.\n10 Mention four challenges in designing IoT systems.\n7. Glossary\n IoT: Internet of Things.\n Sensor: A component that detects or measures a physical condition.\n Actuator: A component that produces a physical action.\n Gateway: A device that connects networks or devices and may translate protocols.\n Protocol: A set of rules for exchanging data.\n Edge computing: Processing data near where it is generated.\n Cloud computing: Using remote computing and storage services over a network.\nNote for the course knowledge base: Add the official IoT syllabus, lecture notes, and professor-approved PDFs to the\nIoT – B.Tech folder. Tag each file with subject = IoT, level = B.Tech, and its unit number. The AI"
+  },
+  {
+    "subject": "IoT",
+    "file": "IoT_BTech_Introduction_and_Topics.pdf",
+    "page": 3,
+    "text": "urse knowledge base: Add the official IoT syllabus, lecture notes, and professor-approved PDFs to the\nIoT – B.Tech folder. Tag each file with subject = IoT, level = B.Tech, and its unit number. The AI assistant should cite\nthe uploaded course sources and say when an answer is not found in them."
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 1,
+    "text": "DEEP LEARNING\nM.Tech Study Notes: Introduction and Important Topics\nPurpose: Introductory M.Tech-level study material for organizing a Deep Learning knowledge folder. This is general\nlearning material, not an official university syllabus. Confirm the topics and depth against Professor Ayesha's prescribed\ncourse outline.\n1. Introduction to Deep Learning\nDeep Learning is a branch of machine learning that uses neural networks with multiple processing layers to learn patterns\nand representations from data. These models can learn useful features from examples and are widely used in image\nunderstanding, speech processing, natural language processing, forecasting, and scientific applications.\nBasic idea: A model receives input data, performs computations through layers, produces a prediction, compares it with\nthe target during training, and updates its parameters to reduce prediction error.\n2. Foundations and Mathematical Background\n Linear algebra: vectors, matrices, tensors, matrix multipl"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 1,
+    "text": "pares it with\nthe target during training, and updates its parameters to reduce prediction error.\n2. Foundations and Mathematical Background\n Linear algebra: vectors, matrices, tensors, matrix multiplication, and dimensionality.\n Calculus: derivatives, partial derivatives, gradients, and the chain rule.\n Probability and statistics: distributions, expectation, variance, likelihood, and sampling.\n Optimization: loss functions, gradient descent, learning rates, and convergence.\n Programming tools: Python, numerical computing libraries, and deep learning frameworks.\n3. Artificial Neural Networks\nAn artificial neural network consists of connected computational units arranged in layers. A typical feed-forward network\nhas an input layer, one or more hidden layers, and an output layer. Each unit applies a weighted sum and a nonlinear\nactivation function.\nImportant concepts\n Neuron, weights, bias, and layers.\n Activation functions: sigmoid, tanh, ReLU, and softmax.\n Forward propagation a"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 1,
+    "text": "it applies a weighted sum and a nonlinear\nactivation function.\nImportant concepts\n Neuron, weights, bias, and layers.\n Activation functions: sigmoid, tanh, ReLU, and softmax.\n Forward propagation and prediction.\n Loss functions for regression and classification.\n Backpropagation and gradient-based parameter updates.\n4. Training and Optimization\nGradient descent\nUpdates model parameters using the gradient of the loss function.\nOptimization variants\nBatch, stochastic, and mini-batch gradient descent; momentum; RMSProp; and Adam.\nLearning rate\nControls the size of parameter updates and strongly affects training stability.\nEpoch, batch, and iteration\nAn epoch is one pass through the training dataset; a batch is a subset used for an update.\nEvaluation"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 2,
+    "text": "Use suitable metrics and validation data to assess performance on unseen examples.\n5. Major Deep Learning Architectures\nConvolutional Neural Networks (CNNs)\nCommonly used for image and spatial data. Study convolution, filters, stride, padding, pooling, and feature maps.\nRecurrent Neural Networks (RNNs)\nDesigned for sequential data. Study hidden states, sequence modelling, and limitations such as vanishing gradients.\nLSTM and GRU\nGated recurrent architectures designed to retain useful information over sequences.\nAutoencoders\nLearn compressed representations by encoding inputs and reconstructing them.\nGenerative Adversarial Networks (GANs)\nUse a generator and discriminator trained in competition to learn data generation.\nTransformers and attention\nUse attention mechanisms to model relationships between elements in a sequence and support many modern language\nand vision systems.\n6. Generalization and Regularization\n Overfitting and underfitting.\n Training, validation, and test dataset se"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 2,
+    "text": "ips between elements in a sequence and support many modern language\nand vision systems.\n6. Generalization and Regularization\n Overfitting and underfitting.\n Training, validation, and test dataset separation.\n Regularization, dropout, and early stopping.\n Data augmentation and normalization.\n Bias-variance trade-off and generalization performance.\n7. Deep Learning Applications\n Computer vision: image classification, object detection, and segmentation.\n Natural language processing: text classification, translation, and question answering.\n Speech: recognition and audio analysis.\n Healthcare and science: image analysis, pattern discovery, and predictive modelling.\n Time-series analysis: forecasting and anomaly detection.\n8. Responsible Use and Practical Challenges\nConsider data quality, privacy, bias, explainability, robustness, computational cost, reproducibility, and responsible\nevaluation. A high score on training data alone does not prove that a model will perform well in re"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 2,
+    "text": "ity, privacy, bias, explainability, robustness, computational cost, reproducibility, and responsible\nevaluation. A high score on training data alone does not prove that a model will perform well in real-world conditions.\n9. Short Revision Questions\n1 Define Deep Learning and explain how it differs from traditional machine learning.\n2 Describe the structure of a feed-forward neural network.\n3 What is an activation function? Explain ReLU and softmax.\n4 Explain forward propagation and backpropagation.\n5 Compare batch, stochastic, and mini-batch gradient descent.\n6 What is overfitting? Describe two methods to reduce it."
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 3,
+    "text": "7 Explain the basic operation of a CNN.\n8 Compare RNN, LSTM, and GRU architectures.\n9 What is the attention mechanism in a Transformer?\n10 Why are training, validation, and test datasets kept separate?\n10. Glossary\n Tensor: A multi-dimensional array used to represent data and parameters.\n Parameter: A learned model value, such as a weight or bias.\n Loss function: A measure of prediction error used during training.\n Gradient: A collection of derivatives indicating how a function changes with its inputs.\n Backpropagation: A method for computing gradients through a neural network.\n Epoch: One complete pass through the training dataset.\n Overfitting: When a model fits training examples well but generalizes poorly to new data.\nNote for the course knowledge base: Add the official M.Tech Deep Learning syllabus, lecture notes, and\nprofessor-approved PDFs to the Deep Learning – M.Tech folder. Tag each file with subject = Deep Learning, level =\nM.Tech, and its unit number. The AI assistan"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "Deep_Learning_MTech_Introduction_and_Topics.pdf",
+    "page": 3,
+    "text": "eep Learning syllabus, lecture notes, and\nprofessor-approved PDFs to the Deep Learning – M.Tech folder. Tag each file with subject = Deep Learning, level =\nM.Tech, and its unit number. The AI assistant should answer from approved course sources and cite the source\ndocument and page. If the answer is not present, it should say so rather than guess."
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 1,
+    "text": " \nRegistration No.:  \n \n \n \n \n \nTotal Number of Pages: 02  Course:  M.Tech  \n Sub_Code:  24PC2001  \n \n3rd  Semester Regular Examination: 2025 -26  \nSUBJECT: Deep Learning  \nBRANCH(S): CSEDS  \nTime: 3 Hours  \nMax Marks: 100  \nQ.Code: U081  \nAnswer Question No.1 (Part-I) which is compulsory, any eight from Part-II and any two from \nPart -III.  \nThe figures in the right -hand  margin indicate marks.  \n  \nPart-I \nQ1   Answer the following questions:  (2 x 10)  \n a)  What is hinge loss in linear machines?  \n b)  Define learning rate.  \n c)  State the importance of optimization in deep learning.  \n d)  What is an epoch in neural network training?  \n e)  Define feature map.  \n f)  State the benefits of skip connections.  \n g)  Define early stopping.  \n h)  How is deep learning used in image denoising tasks?  \n i)  Define generator and discriminator in GAN.  \n j)  How do object detection networks operate?  \n    \n  Part-II   \nQ2   Only Focused-Short Answer Type Questions- (Answer Any Eight out "
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 1,
+    "text": "sing tasks?  \n i)  Define generator and discriminator in GAN.  \n j)  How do object detection networks operate?  \n    \n  Part-II   \nQ2   Only Focused-Short Answer Type Questions- (Answer Any Eight out of Twelve)  (6 x 8)  \n a)  Explain the structure and working of a linear classifier with an example.  \n b)  Derive the gradient descent update rule for minimizing a loss function.  \n c)  Compare Bayesian learning and frequentist learning approaches.  \n d)  Explain the architecture and learning rule of a multilayer perceptron.  \n e)  Describe the backpropagation algorithm with necessary equations.  \n f)  Explain how autoencoders can be used for dimensionality reduction.  \n g)  Describe the working principle of convolutional layers in CNNs.  \n h)  Compare RMSProp and Adam optimizers.  \n i)  Discuss the advantages of normalization layers in deep networks.  \n j)  Explain how gradient vanishing is mitigated by normalization and skip connections.  \n k)  Compare VAE and GAN in terms of objective "
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 1,
+    "text": "uss the advantages of normalization layers in deep networks.  \n j)  Explain how gradient vanishing is mitigated by normalization and skip connections.  \n k)  Compare VAE and GAN in terms of objective functions and output quality.  \n l)  Explain semantic segmentation with CNN-based architectures.  \n                    \n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 2,
+    "text": "    \n   \n \n \n    \n  Part-III   \n  Only Long Answer Type Questions (Answer Any Two out of Four)   \nQ3   Design a decision surface for a two-class linear classifier and explain its geometric \ninterpretation. \n(16)  \n    \nQ4   Design a deep CNN architecture for image classification, discussing each component in \ndetail. \n(16)  \n    \nQ5   Discuss the evolution of optimization techniques from vanilla gradient descent to adaptive \noptimizers in deep nets. \n(16)  \n    \nQ6   Develop an integrated framework combining LSTM and GAN for video sequence prediction.  (16)  \n \n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1\n102-27/11/2025--1"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 3,
+    "text": " \nRegistration No.:  \n \n \n \n \n \nTotal Number of Pages: 02  Course:  M.Tech  \n Sub_Code:  24PC2002  \n \n3rd  Semester Regular Examination: 2025 -26  \nSUBJECT:  Data Fusion  \nBRANCH(S): CSEDS  \nTime: 3 Hours  \nMax Marks: 100  \nQ.Code: U033  \nAnswer Question No.1 (Part-I) which is compulsory, any eight from Part-II and any two from \nPart -III.  \nThe figures in the right -hand  margin indicate marks.  \n  \nPart-I \nQ1   Answer the following questions:  (2 x 10)  \n a)  Define data fusion and mention its primary objectives.  \n b)  Distinguish between data, information, and intelligence in fusion systems.  \n c)  List different sources of uncertainty in sensor data.  \n d)  Define target tracking in the context of data fusion.  \n e)  Differentiate between single-target and multi-target tracking.  \n f)  Define target classification.  \n g)  Differentiate between classification and recognition.  \n h)  Define probabilistic inference.  \n i)  What is hybrid modeling meant in fusion systems?  \n j)  What "
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 3,
+    "text": "  Define target classification.  \n g)  Differentiate between classification and recognition.  \n h)  Define probabilistic inference.  \n i)  What is hybrid modeling meant in fusion systems?  \n j)  What are the challenges in nonlinear sensor data fusion?  \n    \n  Part-II   \nQ2   Only Focused-Short Answer Type Questions- (Answer Any Eight out of Twelve)  (6 x 8)  \n a)  Compare Neuro-Probabilist and Neo-Calculist approaches with examples.  \n b)  Explain how probabilistic and possibilistic models differ in handling uncertainty.  \n c)  Describe the characteristics of a good sensor fusion framework.  \n d)  Explain how uncertainty can be represented and managed in data fusion systems.  \n e)  Explain the working principle of a Kalman filter in single-target tracking.  \n f)  Compare single-sensor and multi-sensor tracking systems with examples.  \n g)  Describe the challenges of clutter and false alarms in target tracking.  \n h)  Compare data-driven and model-driven situation assessment techniques"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 3,
+    "text": " multi-sensor tracking systems with examples.  \n g)  Describe the challenges of clutter and false alarms in target tracking.  \n h)  Compare data-driven and model-driven situation assessment techniques.  \n i)  Describe the process of target aggregation and its challenges.  \n j)  Explain the process of probabilistic reasoning in Bayesian networks.  \n k)  Compare centralized and distributed fusion frameworks.  \n l)  Discuss challenges in real-time decision support for hybrid fusion models.  \n                    \n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "M.Tech DS 3rd Sem 2025-26.pdf",
+    "page": 4,
+    "text": "   \n \n \n  \n \n \n  Part-III   \n  Only Long Answer Type Questions (Answer Any Two out of Four)   \nQ3   Develop a comparative analysis of Neo-Calculist, Neo-Logistic, and Neo-Possibilist \napproaches in dynamic decision environments. \n(16)  \n    \nQ4   Design a multi-sensor multi-target tracking system using the interacting multiple model \n(IMM) architecture and explain each phase. \n(16)  \n    \nQ5   Develop a complete model-based situation assessment system using Bayesian Belief \nNetworks for threat detection. \n(16)  \n    \nQ6   Design a distributed cognitive fusion model incorporating adaptive agents for dynamic \ndecision-making. \n(16)  \n \n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1\n102-25/11/2025--1"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "MCQs m tech.docx",
+    "page": null,
+    "text": "M.Tech – Deep Learning MCQs with Answers\nThese 10 practice MCQs are based on the topics from the M.Tech PYQ shared above. They are not copied verbatim from the exam paper.\n1. What is hinge loss commonly used for?\nA) Image compression\nB) Classification\nC) Data storage\nD) Image resizing\nAnswer: B) Classification\n2. What does the learning rate control?\nA) Number of layers\nB) Size of parameter updates\nC) Dataset size\nD) Number of classes\nAnswer: B) Size of parameter updates\n3. Why is optimization important in Deep Learning?\nA) To reduce the loss\nB) To increase file size\nC) To delete data\nD) To stop predictions\nAnswer: A) To reduce the loss\n4. What is an epoch?\nA) One complete pass through the training dataset\nB) One neuron\nC) One activation function\nD) One output class\nAnswer: A) One complete pass through the training dataset\n5. What is a feature map commonly associated with?\nA) CNN\nB) Database\nC) Operating system\nD) Spreadsheet\nAnswer: A) CNN\n6. What is the main benefit of skip connection"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "MCQs m tech.docx",
+    "page": null,
+    "text": "pass through the training dataset\n5. What is a feature map commonly associated with?\nA) CNN\nB) Database\nC) Operating system\nD) Spreadsheet\nAnswer: A) CNN\n6. What is the main benefit of skip connections?\nA) Help information and gradients pass across layers\nB) Delete hidden layers\nC) Increase image size\nD) Remove training data\nAnswer: A) Help information and gradients pass across layers\n7. What is early stopping used for?\nA) To reduce overfitting\nB) To increase overfitting\nC) To remove the output layer\nD) To increase dataset size\nAnswer: A) To reduce overfitting\n8. Image denoising means:\nA) Adding noise to an image\nB) Removing unwanted noise from an image\nC) Changing image format\nD) Increasing image brightness only\nAnswer: B) Removing unwanted noise from an image\n9. In a GAN, which network generates new data?\nA) Discriminator\nB) Generator\nC) Optimizer\nD) Classifier\nAnswer: B) Generator\n10. What is the purpose of object detection?\nA) To identify and locate objects in an image\nB) To delete"
+  },
+  {
+    "subject": "Deep Learning",
+    "file": "MCQs m tech.docx",
+    "page": null,
+    "text": "enerates new data?\nA) Discriminator\nB) Generator\nC) Optimizer\nD) Classifier\nAnswer: B) Generator\n10. What is the purpose of object detection?\nA) To identify and locate objects in an image\nB) To delete objects\nC) To reduce file size\nD) To convert images into audio\nAnswer: A) To identify and locate objects in an image\nStudy note: These are practice MCQs based on the PYQ topics. They are not verified as official MCQs from the university paper.\n"
+  }
+]
